@@ -1,0 +1,39 @@
+## F7 does nothing
+
+- Did you start the game with `LoveMenu-1.0.exe`? A Steam launch leaves the
+  menu inactive by design. The BepInEx log then says
+  `Not started from the Love Menu launcher - staying inactive.`
+- Did the game take more than 5 minutes to start after the launcher ran? The
+  launch marker expires. Run the launcher again.
+- Check you rebound the menu key in Settings.
+
+## "BepInEx 5 is not installed in the game folder"
+
+Extract BepInEx 5 x64 into the folder that contains `Curio.exe`, start the
+game once from Steam, then run the launcher again. See
+[[Installation|Love-Menu-Installation]].
+
+## "Could not find the LoveCraft install"
+
+Paste the full path of the folder that contains `Curio.exe` when the launcher
+asks. To change it later, delete `LoveMenu.gamedir.txt` next to the exe.
+
+## "Plugin install failed"
+
+The game was probably still running and locking the DLL. Close the game fully
+(check Task Manager for `Curio.exe`) and run the launcher again.
+
+## The game does not start
+
+Steam must be running and signed in. If the game was just closed, wait a few
+seconds: a relaunch too soon after exit can fail silently.
+
+## The game crashed or froze
+
+- `Logs\` next to the launcher has the Unity player logs from each session.
+- `Logs\bepinex_history.log` has every BepInEx log line across sessions.
+- `BepInEx\CrashDumps\` in the game folder has `.dmp` files written when the
+  game hung.
+
+Please attach these when you open an
+[issue](https://github.com/NNKTV28/LoveMenu/issues).
