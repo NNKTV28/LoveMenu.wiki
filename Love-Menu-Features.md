@@ -1,6 +1,6 @@
 Open the menu with **F7**. Sections are listed on the left.
 
-The Chat section was removed in 1.1.0. Updating deletes the chat history and
+The Free Camera feature was removed in 1.1.1; the game has its own. The Chat section was removed in 1.1.0. Updating deletes the chat history and
 ignore words that older versions stored in `BepInEx\config\local.flymod.cfg`.
 
 ## Home
@@ -14,9 +14,8 @@ heap and game uptime.
 |---|---|
 | Fly | Space to rise, Left Ctrl to sink, WASD to move. Keys are rebindable. |
 | Lock Body Rotation | Stops right-click camera drag from also turning your avatar. |
-| Free Camera | Detaches the camera. Your avatar stays where it is. |
 | Movement Speed | Multiplies normal walk speed. |
-| Knockback Immunity | Reverts sudden shoves, such as snowball hits. |
+| Knockback Immunity | **Experimental.** Holds your position against shoves while you press no movement keys. Does not yet stop snowball and ball hits reliably. |
 
 ## Teleports
 
@@ -41,7 +40,8 @@ heap and game uptime.
 
 - **Diagnostics**: if the main thread stops responding for 10 s, writes a
   `.dmp` crash dump to `BepInEx\CrashDumps\`. Hangs otherwise leave no trace.
-- **Confirmed fixes**: crash causes that were found and fixed in the menu.
+- **Confirmed fixes**: crash causes that were found and fixed in the menu,
+  such as the console click freeze (see [[Troubleshooting|Love-Menu-Troubleshooting]]).
 - **Experimental workarounds**: off by default. Turn one off again if it
   causes unexpected behaviour.
 

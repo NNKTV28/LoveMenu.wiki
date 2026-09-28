@@ -36,6 +36,17 @@ The game was probably still running and locking the DLL. Close the game fully
 Steam must be running and signed in. If the game was just closed, wait a few
 seconds: a relaunch too soon after exit can fail silently.
 
+## The game froze after clicking the BepInEx console
+
+Clicking inside the black BepInEx console window starts a text selection, and
+Windows pauses everything written to that window until the selection ends. The
+game writes its log there, so it freezes. Press Esc or right-click the console
+to unfreeze it.
+
+From 1.1.1, the menu turns this off when you start the game with the
+launcher. For a plain Steam launch, set `Enabled = false` under
+`[Logging.Console]` in `BepInEx\config\BepInEx.cfg` to hide the console.
+
 ## The game crashed or froze
 
 - `Logs\` next to the launcher has the Unity player logs from each session.
