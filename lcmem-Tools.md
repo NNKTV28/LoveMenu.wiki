@@ -1,38 +1,8 @@
-Two standalone tools in `lc_patches/` are built on `lcmem`.
+`lc_patches/` holds standalone tools built on `lcmem`.
 
-## chat_integration
-
-Reads the client's chat from memory and writes it to disk, one file per
-conversation per day. Read-only: nothing is written into the game.
-
-```bash
-cd lc_patches/chat_integration
-python chat_logger.py              # follow chat as it arrives
-python chat_logger.py --once       # dump what is in memory now, then exit
-python chat_logger.py --jsonl      # also write structured .jsonl files
-```
-
-Output layout:
-
-```
-chat_integration/
-  local/2026-09-09.log
-  private/SomePlayer/2026-09-09.log
-  channel/SomeGroup/2026-09-09.log
-  system/GLOBAL EUROPE/2026-09-09.log
-```
-
-Lines match how the client shows them:
-
-```
-21:02 [some_player] : hi, anyone here?
-```
-
-Rich-text colour markup is stripped from `.log`; `--jsonl` keeps the raw
-text.
-
-The log folders are in `.gitignore`. They contain other players' messages,
-so do not commit or share them.
+The `chat_integration` chat logger was removed in 1.1.0: it recorded other
+players' messages, which the [project rules](https://github.com/NNKTV28/LoveMenu/blob/main/CONTRIBUTING.md#project-rules)
+no longer allow.
 
 ## lc_flight
 

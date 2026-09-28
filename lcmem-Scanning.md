@@ -47,4 +47,4 @@ Now you have a class and a field name instead of an address. Write a
 `ChatChannelInfo`'s name is in the metadata heap but nothing points at it.
 Where that happens, find objects by their known field layout instead. It is
 faster (one sweep, not two) and more robust. See `find_message_vtable` in
-`lc_patches/chat_integration/chat_logger.py`.
+`lc_patches/lc_flight/locate.py`.

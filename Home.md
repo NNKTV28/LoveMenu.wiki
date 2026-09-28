@@ -13,6 +13,12 @@ the **Lovecraft** client (`Curio.exe`, Unity 64-bit, Mono backend):
   [[Love Menu Installation|Love-Menu-Installation]].
 - **Want to look inside the client?** Start at [[lcmem]].
 
+## Contributing
+
+Bug reports, ideas and fixes are welcome. Read
+[CONTRIBUTING.md](https://github.com/NNKTV28/LoveMenu/blob/main/CONTRIBUTING.md)
+first: it has the project rules and the templates to use.
+
 ## Read this first
 
 Lovecraft is an online game. Everything here is **client-side only**.

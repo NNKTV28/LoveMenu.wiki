@@ -1,5 +1,8 @@
 Open the menu with **F7**. Sections are listed on the left.
 
+The Chat section was removed in 1.1.0. Updating deletes the chat history and
+ignore words that older versions stored in `BepInEx\config\local.flymod.cfg`.
+
 ## Home
 
 Live dashboard: FPS and RAM graphs (last 30 s), frame time, VRAM, managed
@@ -20,12 +23,6 @@ heap and game uptime.
 - **Find objects**: search the current room for objects by name (bottles,
   letters, anything) and teleport to them.
 - **Teleport to Friend**: lists friends currently visible in the room.
-
-## Chat
-
-- **Chat History**: messages seen this session, grouped by sender.
-- **Auto-Ignore by Keyword**: sends the game's own Block/Ignore request when a message
-  contains one of your trigger words.
 
 ## Performance
 

@@ -51,14 +51,13 @@ It cannot change anything the server owns. See [[Home]].
 - [[Scanning|lcmem-Scanning]]: finding a value and turning it into a named field
 - [[Patches|lcmem-Patches]]: shareable JSON patches with backup and revert
 - [[Mono internals|lcmem-Mono-Internals]]: how field offsets are predicted
-- [[Tools: chat and flight|lcmem-Tools]]: `chat_integration` and `lc_flight`
+- [[Tools: flight|lcmem-Tools]]: `lc_flight`
 
 ## Tests
 
 ```bash
 python tests/test_roundtrip.py   # scan/refine/write against a throwaway process
 python tests/test_offline.py     # metadata parsing and patches, no game needed
-python tests/test_chat.py        # chat reader against replica structures
 python tests/test_flight.py      # flight locator against replica structures
 ```
 
