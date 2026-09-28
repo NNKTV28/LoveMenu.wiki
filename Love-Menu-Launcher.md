@@ -2,7 +2,9 @@
 Each time you run it, it does these steps in order:
 
 1. **Finds the game.** See [Finding the game](#finding-the-game) below.
-2. **Checks BepInEx 5** is installed (`BepInEx\core\BepInEx.dll`).
+2. **Installs BepInEx 5 if it is missing.** BepInEx 5.4.23.5 (x64) is built
+   into the exe as the official release zip. The launcher asks first, then
+   extracts it next to `Curio.exe`. An existing install is left alone.
 3. **Archives logs.** Unity keeps only the current and previous
    `Player.log`. The launcher copies both into `Logs\` with a timestamp, so
    older sessions are not lost.
@@ -57,6 +59,8 @@ The launcher saves that path too. Other options:
 | `--game-dir <path>` | use this game folder and save it |
 | `--reset-path` | forget the saved folder and search again |
 | `--find-game` | print the folder it would use, then exit without launching |
+| `--setup-only` | install BepInEx and the plugin, then exit without launching |
+| `--yes` | install BepInEx without asking |
 
 ## The launch marker
 

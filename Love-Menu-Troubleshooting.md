@@ -7,11 +7,12 @@
   launch marker expires. Run the launcher again.
 - Check you rebound the menu key in Settings.
 
-## "BepInEx 5 is not installed in the game folder"
+## "BepInEx 5 is required. Nothing was changed in the game folder."
 
-Extract BepInEx 5 x64 into the folder that contains `Curio.exe`, start the
-game once from Steam, then run the launcher again. See
-[[Installation|Love-Menu-Installation]].
+You answered no when the launcher offered to install BepInEx, or the install
+failed. Run the launcher again and press Enter at the question. If it says
+"BepInEx install failed", close the game and check that the game folder is
+not read-only. See [[Installation|Love-Menu-Installation]].
 
 ## "Could not find the LoveCraft install"
 

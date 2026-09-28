@@ -1,30 +1,31 @@
 ## Requirements
 
 - Windows, Lovecraft installed through Steam
-- [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) (x64, the
-  `BepInEx_win_x64_5.x.x.zip` build). BepInEx 6 is not supported.
+
+That's it. From 1.2.0 the launcher installs the mod loader (BepInEx 5) for you.
 
 ## Steps
 
-1. **Install BepInEx 5.** Extract the zip into the game folder, the one that
-   contains `Curio.exe`. For a default Steam library that is:
-   ```
-   C:\Program Files (x86)\Steam\steamapps\common\LoveCraft\Application
-   ```
-   After extracting, you should see `BepInEx\`, `winhttp.dll` and
-   `doorstop_config.ini` next to `Curio.exe`.
-2. **Start the game once from Steam**, wait for the main menu, then close it.
-   This lets BepInEx create its folders.
-3. **Download `LoveMenu-<version>.exe`** from
+1. **Download `LoveMenu-<version>.exe`** from
    [Releases](https://github.com/NNKTV28/LoveMenu/releases). Put it in any
    folder you like, for example `Documents\LoveMenu`. It writes a `Logs\`
    folder next to itself.
-4. **Run `LoveMenu-<version>.exe`.** It finds the game, installs the plugin, and
-   starts the game through Steam.
-5. In game, press **F7**.
+2. **Run it.** It finds the game, then:
+   - if BepInEx 5 is missing, asks `Install BepInEx 5.4.23.5 into the game
+     folder now? [Y/n]`. Press Enter to install it.
+   - installs the menu plugin
+   - starts the game through Steam
+3. In game, press **F7**.
 
 From now on, always start the game with `LoveMenu-<version>.exe` when you want the
 menu. Start it from Steam when you don't.
+
+To set everything up without starting the game, run it with `--setup-only`.
+
+### Already have BepInEx?
+
+The launcher uses your existing install and doesn't change it. BepInEx 6 is
+not supported.
 
 ## Updating
 
@@ -36,4 +37,5 @@ Download the new exe and run it. It replaces the plugin in
 - Menu only: delete `BepInEx\plugins\FlyMod.dll` and
   `BepInEx\config\local.flymod.cfg`.
 - BepInEx too: also delete `BepInEx\`, `winhttp.dll`,
-  `doorstop_config.ini` and `.doorstop_version` from the game folder.
+  `doorstop_config.ini`, `.doorstop_version` and `changelog.txt` from the
+  game folder.
