@@ -1,12 +1,7 @@
-`LoveMenu-1.0.exe` is the whole install: the plugin DLL is embedded inside it.
+`LoveMenu-<version>.exe` is the whole install: the plugin DLL is embedded inside it.
 Each time you run it, it does these steps in order:
 
-1. **Finds the game.** It checks, in order:
-   - a path saved earlier in `LoveMenu.gamedir.txt` next to the exe
-   - every Steam library listed in `steamapps\libraryfolders.vdf`, using the
-     game's `appmanifest_2692440.acf`
-   - if both fail, it asks you to paste the folder that contains `Curio.exe`,
-     and saves your answer
+1. **Finds the game.** See [Finding the game](#finding-the-game) below.
 2. **Checks BepInEx 5** is installed (`BepInEx\core\BepInEx.dll`).
 3. **Archives logs.** Unity keeps only the current and previous
    `Player.log`. The launcher copies both into `Logs\` with a timestamp, so
@@ -22,6 +17,46 @@ Each time you run it, it does these steps in order:
 
 Keep the launcher window open while you play if you want the log. Closing it
 does not close the game.
+
+## Finding the game
+
+The launcher looks for the folder that contains `Curio.exe`, in this order,
+and uses the first match:
+
+1. the `--game-dir` option, if you passed one
+2. the path saved from an earlier run, in `LoveMenu.gamedir.txt` next to the exe
+3. the running game, if Lovecraft is already open
+4. Steam's own records: every library in `steamapps\libraryfolders.vdf`,
+   using the game's `appmanifest_2692440.acf`. Steam is found through the
+   registry, both per-user and machine-wide.
+5. the Windows "Apps & features" entry Steam creates for the game
+6. common library folders on every drive, such as `D:\SteamLibrary` and
+   `C:\Program Files (x86)\Steam`
+
+If none of these works, the launcher asks you:
+
+- press **Enter** to open a file picker and select `Curio.exe`, or
+- paste a folder path, or
+- type **Q** to quit.
+
+You can give the `Application` folder, the `LoveCraft` folder above it, or
+`Curio.exe` itself. The launcher saves your answer, so it asks only once.
+
+### Setting the path manually
+
+Create a shortcut to the exe and add the option to its **Target**:
+
+```
+"C:\Tools\LoveMenu-1.0.1.exe" --game-dir "E:\Games\LoveCraft\Application"
+```
+
+The launcher saves that path too. Other options:
+
+| Option | Does |
+|---|---|
+| `--game-dir <path>` | use this game folder and save it |
+| `--reset-path` | forget the saved folder and search again |
+| `--find-game` | print the folder it would use, then exit without launching |
 
 ## The launch marker
 

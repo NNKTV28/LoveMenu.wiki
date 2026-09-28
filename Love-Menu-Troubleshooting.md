@@ -1,6 +1,6 @@
 ## F7 does nothing
 
-- Did you start the game with `LoveMenu-1.0.exe`? A Steam launch leaves the
+- Did you start the game with `LoveMenu-<version>.exe`? A Steam launch leaves the
   menu inactive by design. The BepInEx log then says
   `Not started from the Love Menu launcher - staying inactive.`
 - Did the game take more than 5 minutes to start after the launcher ran? The
@@ -15,8 +15,16 @@ game once from Steam, then run the launcher again. See
 
 ## "Could not find the LoveCraft install"
 
-Paste the full path of the folder that contains `Curio.exe` when the launcher
-asks. To change it later, delete `LoveMenu.gamedir.txt` next to the exe.
+When the launcher asks, press Enter and select `Curio.exe` in the file picker,
+or paste the game folder. You can also start it with
+`--game-dir "<folder>"`. See
+[[Finding the game|Love-Menu-Launcher#finding-the-game]].
+
+## The launcher uses the wrong game folder
+
+Run it once with `--reset-path` to search again, or with
+`--game-dir "<folder>"` to set the folder yourself. Run it with
+`--find-game` to see which folder it picks, without starting the game.
 
 ## "Plugin install failed"
 

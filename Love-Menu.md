@@ -7,7 +7,7 @@ Press **F7** in game to open it (you can rebind this in Settings).
 ## Menu is launcher-only
 
 The menu is active **only when you start the game through the launcher**
-(`LoveMenu-1.0.exe`). If you start Lovecraft normally from Steam, the plugin
+(`LoveMenu-<version>.exe`). If you start Lovecraft normally from Steam, the plugin
 loads but stays inactive: no menu, no patches, no hotkeys. That way the plain
 Steam launch is always the untouched game.
 

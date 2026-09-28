@@ -8,7 +8,7 @@ the **Lovecraft** client (`Curio.exe`, Unity 64-bit, Mono backend):
 
 ## Quick start
 
-- **Just want the menu?** Download `LoveMenu-1.0.exe` from
+- **Just want the menu?** Download `LoveMenu-<version>.exe` from
   [Releases](https://github.com/NNKTV28/LoveMenu/releases) and follow
   [[Love Menu Installation|Love-Menu-Installation]].
 - **Want to look inside the client?** Start at [[lcmem]].

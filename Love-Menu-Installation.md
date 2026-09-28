@@ -15,15 +15,15 @@
    `doorstop_config.ini` next to `Curio.exe`.
 2. **Start the game once from Steam**, wait for the main menu, then close it.
    This lets BepInEx create its folders.
-3. **Download `LoveMenu-1.0.exe`** from
+3. **Download `LoveMenu-<version>.exe`** from
    [Releases](https://github.com/NNKTV28/LoveMenu/releases). Put it in any
    folder you like, for example `Documents\LoveMenu`. It writes a `Logs\`
    folder next to itself.
-4. **Run `LoveMenu-1.0.exe`.** It finds the game, installs the plugin, and
+4. **Run `LoveMenu-<version>.exe`.** It finds the game, installs the plugin, and
    starts the game through Steam.
 5. In game, press **F7**.
 
-From now on, always start the game with `LoveMenu-1.0.exe` when you want the
+From now on, always start the game with `LoveMenu-<version>.exe` when you want the
 menu. Start it from Steam when you don't.
 
 ## Updating
