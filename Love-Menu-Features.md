@@ -5,6 +5,11 @@ Most switches have a **+ Key** button next to them: click it, then press a
 key to toggle that feature without opening the menu. Backspace clears the
 key, Esc cancels. A short message in the corner confirms each change.
 
+The first time the menu runs, a short **welcome tour** shows you around. Replay
+it any time with **Credits → Welcome tour**.
+
+The menu remembers where you left it on screen and which page was open.
+
 Free Camera was removed in 1.1.1 (the game has its own), and the Chat section
 in 1.1.0.
 
@@ -20,7 +25,7 @@ in 1.1.0.
 
 | Feature | What it does |
 |---|---|
-| Fly | Space to rise, Left Ctrl to sink, WASD to move. Speed slider and **Unstick me** (pops you up 3 m). |
+| Fly | Space to rise, Left Ctrl to sink, WASD to move. No collisions while flying: you pass through walls and floors, and land on the first solid surface below when you turn it off. Speed slider and **Unstick me** (pops you up 3 m). |
 | Movement speed | Multiplies normal walk speed, 1x to 4x. |
 | Knockback immunity | **Experimental.** Holds your position against shoves while you press no movement keys. Does not yet stop snowball and ball hits reliably. |
 | Lock body rotation | Stops right-click camera drag from also turning your avatar. |
@@ -60,6 +65,8 @@ in 1.1.0.
 
 - **Freeze watchdog:** if the game stops responding for 10 s, a `.dmp` crash
   dump is saved to `BepInEx\CrashDumps\`. **Open dumps folder** opens it.
+- **Detailed logging:** off by default. Turn it on when reporting a bug: it
+  writes extra detail (windows, popups, knockback, body rotation) to the log.
 - **Fixed crashes:** crash causes found and fixed in the menu, such as the
   console click freeze (see [[Troubleshooting|Love-Menu-Troubleshooting]]).
 - **Experimental workarounds:** off by default. Turn one off again if it
@@ -77,5 +84,9 @@ in 1.1.0.
   corner you pick. It stays on screen with the menu closed.
 - **Reset all settings:** click twice to confirm. Waypoints are kept.
 
-Settings are saved to `BepInEx\config\local.flymod.cfg` when you close the
-menu.
+Settings, including performance and graphics choices, are saved to
+`BepInEx\config\local.flymod.cfg` automatically every couple of seconds.
+Graphics settings you never changed are left to the game.
+
+While you type in the menu's search box or a waypoint name, the game ignores
+your movement keys.
