@@ -89,14 +89,17 @@ Press **Refresh** to list friends in the same room, then **Go**.
 
 ![NPC list and collection log](images/menu-teleports2.png)
 
-Every NPC and character in the room with its distance. **Go** takes you next
-to them. The list refreshes when you open the page, or press **Refresh**.
+Every NPC and character in the room with its distance, nearest first.
+Vehicles, treadmills and other props are left out. **Go** takes you next to
+them. The list refreshes when you open the page, or press **Refresh**.
 
 ### Collected today
 
-Everything you pick up shows a short notice and is counted here, with the
-latest pickups underneath. The full history is written to
-`BepInEx\LoveMenu\collected.log`.
+Quest items you pick up (shells, letters, keys and flowers - flowers show as
+**Pickup**) show a short notice and are counted here, with the latest pickups
+underneath. **Open log** opens `BepInEx\LoveMenu\collected.log`, the full
+history. Other things that disappear next to you are written to the log as
+"Other", which helps to find the name of a new quest item.
 
 ### Quiz helper
 
