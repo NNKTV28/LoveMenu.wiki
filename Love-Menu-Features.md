@@ -28,6 +28,8 @@ which page each setting is on; click one to jump there.
   button. The menu checks once per session.
 - **Quick toggles:** Fly, Movement speed, Knockback immunity and Quiz helper,
   each showing whether it is on.
+- **Kiss of Fortune:** the soonest free fortune-ball opening, with a
+  countdown. **Open** goes to the Fortune tab.
 - **System:** live FPS and RAM graphs, frame time, VRAM, managed heap and
   game uptime.
 
@@ -85,6 +87,9 @@ when you reset settings.
 
 Press **Refresh** to list friends in the same room, then **Go**.
 
+**Tell me when friends arrive** (on by default) shows "Name is here" when a shows up in your room, and who is already there when you arrive.
+**Also when they leave** adds a notice when they go.
+
 ### NPCs in this room
 
 ![NPC list and collection log](images/menu-teleports2.png)
@@ -113,6 +118,17 @@ and its answer. Switch it on or off here or in Home → Quick toggles.
 
 Quizzes are per player and only give entertainment rewards.
 
+## Fortune
+
+Kiss of Fortune and the other fortune balls give one free opening a day. Click
+a ball once and its timer shows here and on Home, and keeps counting after a
+restart. Each ball lists its countdown, the paid price, how many openings are
+left today and which room it is in. **Go** takes you to the ball when you are
+in that room. **Tell me when it's free** shows a notice once the free opening
+is ready.
+
+The menu only reads the timer the game sends. Opening the ball, prizes and
+the timer itself stay with the game's server.
 ## Performance
 
 ![Performance page](images/menu-performance.png)
@@ -128,6 +144,32 @@ Quizzes are per player and only give entertainment rewards.
   biggest RAM and VRAM saving), shadow distance and model detail, plus
   **Reset to game defaults**.
 
+## Rendering
+
+- **Performance profile:** Quality, Balanced or Potato in one click. It sets
+  the switches below, Show people and texture resolution. "Custom" shows
+  when you have changed things by hand.
+- **FPS benchmark:** measures 30 s and shows the average FPS and the "1%
+  low" (the slowest 1% of frames - what stutter feels like). Stand still in
+  the same spot and run it with a setting off and on to compare.
+- **Show people:** Everyone, My clan or Friends. Everyone else, with their
+  pets and name tags, is not drawn on your screen - the biggest FPS win in
+  packed clubs. Only on your PC: they still see you and chat works.
+- **Graphics API** (experimental): DirectX 11 (the game's default), DirectX 12
+  or Vulkan, plus **Multithreaded rendering** (Unity's native graphics jobs).
+  The launcher applies it the next time you start the game with the Love
+  Menu exe; Steam may ask you to allow the launch options. If the game does
+  not run a full minute, the launcher goes back to DirectX 11 by itself.
+
+| Switch | What it does |
+|---|---|
+| Smooth loading | When people arrive, the game spends up to 200 ms per frame building their avatars. This caps it at 8 ms: no stutter, people appear a little later. |
+| Only the sun casts shadows | Lamps and spotlights stop casting shadows. Each one draws the room six more times. |
+| Avatar draw distance 50 m | Avatars and NPCs further than 50 m from the camera are not drawn. |
+| Cheaper mirrors | Mirrors update every other frame and without shadows. |
+| No reflection refresh hitch | Room reflections are drawn once instead of every minute. |
+| Decals for the main view only | Decal passes are only drawn for your view, not for mirrors and water. |
+| Sky effects off | Turns off the sky's sun shafts, sky blur and temporal reprojection. |
 ## Crashes
 
 ![Crashes page](images/menu-crashes.png)
@@ -141,6 +183,18 @@ Quizzes are per player and only give entertainment rewards.
   `BepInEx\LoveMenu\captured-scripts`. Off again after a restart.
 - **Fixed crashes:** crash causes found and fixed in the menu, such as the
   console click freeze (see [[Troubleshooting|Love-Menu-Troubleshooting]]).
+- **Game errors:** every error the game reports is collected in
+  `BepInEx\LoveMenu\errors.log` (each different error once, in full) and
+  `errors-summary.txt` (how often each happened). Send these when reporting
+  a bug.
+- **Make crash report:** one zip on your desktop with the logs, collected
+  errors, crash dumps, settings and a PC summary. If the game will not start,
+  run `LoveMenu-1.6.0.exe --report` instead: it also adds the Windows
+  crash entries (power loss, bluescreens, graphics driver resets). Nothing is
+  uploaded.
+- **Load fixes:** DynamicBones settings fix (rescues hair and cloth physics
+  from broken settings), Wrong-asset load fix and Missing-parent load fix.
+  Off by default.
 - **Experimental workarounds:** turn one off again if it causes problems.
 
 ## Settings
