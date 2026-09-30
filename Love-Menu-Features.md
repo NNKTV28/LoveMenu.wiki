@@ -74,19 +74,13 @@ which page each setting is on; click one to jump there.
 
 Search the current room by name and jump to what you find.
 
-- **Quick searches** for quest items: **seashells**, **letters**,
-  **flowers** and **keys**. Quest items only exist while their quest is
-  active, so accept the quest first.
+- **Quick searches** for quest items: **seashells**, **letters** and
+  **flowers**. Quest items only exist while their quest is active, so accept
+  the quest first.
 - **Go to next** teleports you to the next item, one at a time, skipping the
   ones you already visited. It shows how many are left nearby and has its
   own hotkey. You still pick each item up yourself.
-- **Go to safe** appears while searching for keys (Key Hunter). It takes you
-  to the safe once you have the keys.
 - **Quest giver** takes you to the NPC who hands out the daily quests.
-- **List names** lists every object in the room, and marks what is new since
-  the last time you pressed it. Useful for finding the name of something new.
-- **Near me** lists everything within 4 m of you.
-- **Exact names only** off also matches names that only contain the word.
 
 ### Waypoints
 
@@ -143,10 +137,8 @@ Quizzes are per player and only give entertainment rewards.
 ![Performance page](images/menu-performance.png)
 
 - **Memory:** game RAM against your PC's total, and **Free memory now**
-  (a short freeze, about 0.3 s). Unity only unloads unused assets when the
+  (a short freeze, about 0.3 s; the result shows when it's done). Unity only unloads unused assets when the
   scene changes, so RAM climbs in busy hubs.
-- **Auto-free when RAM is high:** at most once every 90 s, above a
-  threshold you choose.
 - **Hide player wings:** the cheapest win in a crowded room. Turning it off
   brings them back.
 - **Graphics:** texture resolution (Full, Half, Quarter, Eighth - the
@@ -188,21 +180,17 @@ Quizzes are per player and only give entertainment rewards.
 ![Crashes page](images/menu-crashes.png)
 
 - **Freeze watchdog:** if the game stops responding for 10 s, a `.dmp` crash
-  dump is saved to `BepInEx\CrashDumps\`. **Open dumps folder** opens it.
-- **Detailed logging:** off by default. Turn it on when reporting a bug: it
-  writes extra detail (windows, popups, knockback, body rotation) to the log.
-- **Capture world scripts:** for developers. Saves the world scripts the
-  game downloads (quests, quizzes) and the server's messages to them to
-  `BepInEx\LoveMenu\captured-scripts`. Off again after a restart.
-- **Fixed crashes:** crash causes found and fixed in the menu, such as the
-  console click freeze (see [[Troubleshooting|Love-Menu-Troubleshooting]]).
+  dump is saved to `BepInEx\CrashDumps\`, and `hangs.log` there names the
+  part of the game each thread was stuck in and whether the game was in the
+  background (alt-tab).
 - **Game errors:** every error the game reports is collected in
   `BepInEx\LoveMenu\errors.log` (each different error once, in full) and
-  `errors-summary.txt` (how often each happened). Send these when reporting
-  a bug.
+  `errors-summary.txt` (how often each happened). They go into the crash
+  report.
 - **Make crash report:** one zip on your desktop with the logs, collected
-  errors, crash dumps, settings and a PC summary. If the game will not start,
-  run `LoveMenu-1.6.0.exe --report` instead: it also adds the Windows
+  errors, crash dumps, freeze reports, settings and a PC summary. Send it
+  when reporting a bug or a freeze. If the game will not start, run
+  `LoveMenu-1.8.0.exe --report` instead: it also adds the Windows
   crash entries (power loss, bluescreens, graphics driver resets). Nothing is
   uploaded.
 - **Load fixes:** DynamicBones settings fix (rescues hair and cloth physics
@@ -221,14 +209,11 @@ a switch.
 | Pose load fix | Joining a room where people were posing showed them inside each other. |
 | Chat overlap fix | A chat channel added later was drawn over the one you were reading. |
 | Chat link click fix | Clicking a link in chat put the sender's name in the chat box instead of opening it. |
+| Stuck in action fix | After a pose, dance or other shared action, only the one who started it could leave the group; everyone else got "player is busy" until F5. |
 | DynamicBones settings fix | Avatars whose hair and cloth physics settings arrive broken got none. |
 | Wrong-asset load fix | Some objects loaded their animator instead of their model and didn't appear. |
 | Missing-parent load fix | Lights on avatars and pets that arrived first didn't load. |
 
-- **Lag spike recorder:** every hitch (a frame over 50 ms) and what happened
-  in it - objects loading, garbage collection, chat messages or Love Menu's
-  own features. Saved to `BepInEx\LoveMenu\lag.log`.
-- **Pose recorder:** logs where you and your pose partner are placed.
 ## Settings
 
 ![Settings page](images/menu-settings.png)
