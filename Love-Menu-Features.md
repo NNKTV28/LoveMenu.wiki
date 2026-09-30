@@ -29,7 +29,8 @@ which page each setting is on; click one to jump there.
 - **Quick toggles:** Fly, Movement speed, Knockback immunity and Quiz helper,
   each showing whether it is on.
 - **Kiss of Fortune:** the soonest free fortune-ball opening, with a
-  countdown. **Open** goes to the Fortune tab.
+  countdown (click a ball once to start it). **Go** takes you to the ball when
+  it's in your room. The notice switch is in Settings.
 - **System:** live FPS and RAM graphs, frame time, VRAM, managed heap and
   game uptime.
 
@@ -60,6 +61,15 @@ which page each setting is on; click one to jump there.
 
 ![Teleports page: find objects, waypoints, friends and NPCs](images/menu-teleports.png)
 
+### Minimap and Back
+
+- **Minimap** (with its own hotkey): a map of the room in the corner you pick,
+  a top-down picture with dots - green friends, purple clan, grey players,
+  yellow NPCs, a white arrow for you. Hover a dot for the name and distance;
+  click a dot or any spot to teleport there. Range 25 to 200 m, north-up or
+  turning with the camera, picture on or off.
+- **Back** (with its own hotkey): returns you to where your last teleport
+  started in this room, up to 20 steps.
 ### Find objects
 
 Search the current room by name and jump to what you find.
@@ -118,17 +128,16 @@ and its answer. Switch it on or off here or in Home → Quick toggles.
 
 Quizzes are per player and only give entertainment rewards.
 
-## Fortune
+## People
 
-Kiss of Fortune and the other fortune balls give one free opening a day. Click
-a ball once and its timer shows here and on Home, and keeps counting after a
-restart. Each ball lists its countdown, the paid price, how many openings are
-left today and which room it is in. **Go** takes you to the ball when you are
-in that room. **Tell me when it's free** shows a notice once the free opening
-is ready.
-
-The menu only reads the timer the game sends. Opening the ball, prizes and
-the timer itself stay with the game's server.
+- **People in this room:** everyone nearest first, with clan and distance,
+  a search box and **Go**. **Only** shows just the people you pick - everyone
+  else, with their name tags, disappears from your screen (they still see
+  you). **Show everyone** brings them back; picks last until you restart.
+- **Chat log:** everything your chat receives, saved per day in
+  `BepInEx\LoveMenu\chat`, with a search box over the last 300 messages.
+- **Mention alerts:** a notice when someone writes your name or one of your
+  words, and the taskbar button flashes if the game is in the background.
 ## Performance
 
 ![Performance page](images/menu-performance.png)
@@ -146,6 +155,10 @@ the timer itself stay with the game's server.
 
 ## Rendering
 
+- **Name tags:** All, 40 m, 25 m, 10 m or None - only show the tags of people
+  that close to the camera. Only the tags are hidden.
+- **Auto crowd mode:** with 25+ people and FPS under 40, Show people switches
+  to Friends by itself, and back when the room empties.
 - **Performance profile:** Quality, Balanced or Potato in one click. It sets
   the switches below, Show people and texture resolution. "Custom" shows
   when you have changed things by hand.
@@ -197,6 +210,25 @@ the timer itself stay with the game's server.
   Off by default.
 - **Experimental workarounds:** turn one off again if it causes problems.
 
+## Bug fixes
+
+Fixes for bugs in the game itself. Confirmed fixes are on by default; each has
+a switch.
+
+| Fix | The bug |
+|---|---|
+| Clothing remove fix | Removing an accessory from a different Accessories tab than the one it's worn in did nothing. |
+| Pose load fix | Joining a room where people were posing showed them inside each other. |
+| Chat overlap fix | A chat channel added later was drawn over the one you were reading. |
+| Chat link click fix | Clicking a link in chat put the sender's name in the chat box instead of opening it. |
+| DynamicBones settings fix | Avatars whose hair and cloth physics settings arrive broken got none. |
+| Wrong-asset load fix | Some objects loaded their animator instead of their model and didn't appear. |
+| Missing-parent load fix | Lights on avatars and pets that arrived first didn't load. |
+
+- **Lag spike recorder:** every hitch (a frame over 50 ms) and what happened
+  in it - objects loading, garbage collection, chat messages or Love Menu's
+  own features. Saved to `BepInEx\LoveMenu\lag.log`.
+- **Pose recorder:** logs where you and your pose partner are placed.
 ## Settings
 
 ![Settings page](images/menu-settings.png)
