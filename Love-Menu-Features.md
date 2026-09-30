@@ -66,8 +66,8 @@ which page each setting is on; click one to jump there.
 - **Minimap** (with its own hotkey): a map of the room in the corner you pick,
   a top-down picture with dots - green friends, purple clan, grey players,
   yellow NPCs, a white arrow for you. Hover a dot for the name and distance;
-  click a dot or any spot to teleport there. Range 25 to 200 m, north-up or
-  turning with the camera, picture on or off.
+  click a dot or any spot to teleport there. Range 25 to 200 m, the map stays
+  north-up and your arrow turns with the camera, picture on or off.
 - **Back** (with its own hotkey): returns you to where your last teleport
   started in this room, up to 20 steps.
 ### Find objects
